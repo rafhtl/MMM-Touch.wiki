@@ -5,6 +5,33 @@ git clone https://github.com/rafhtl/MMM-Touch
 ```
 from original gfischershaw. Tahnk you
 I am going to enhance with screen portrait
+In truth it all works you only need to revert the outs of swipe
+
+`"SWIPE_LEFT_1": (commander) => {
+                      commander.sendNotification("SHOW_ALERT", {
+                        title: "SWIPE_UP",
+                        timer: 1000,
+                      })
+                    },
+                    "SWIPE_RIGHT_1": (commander) => {
+                      commander.sendNotification("SHOW_ALERT", {
+                        title: "SWIPE_DOWN",
+                        timer: 1000,
+                      })
+                    },
+                    "SWIPE_UP_1": (commander) => {
+                      commander.sendNotification("SHOW_ALERT", {
+                        title: "SWIPE_RIGHT",
+                        timer: 1000,
+                      })
+                    },
+                    "SWIPE_DOWN_1": (commander) => {
+                      commander.sendNotification("SHOW_ALERT", {
+                        title: "SWIPE_LEFT",
+                        timer: 1000,
+                      })
+                    },`
+
 rafhtl
 ## II. Configuration
 
