@@ -1,9 +1,11 @@
 ## I. Install
 ```sh
 cd <YOUR_MAGIC_MIRROR_DIRECTORY>/modules
-git clone https://github.com/gfischershaw/MMM-Touch
+git clone https://github.com/rafhtl/MMM-Touch
 ```
-
+from original gfischershaw. Tahnk you
+I am going to enhance with screen portrait
+rafhtl
 ## II. Configuration
 
 ### Simple
